@@ -2,11 +2,11 @@
 
 SCRIPT_REPO="https://git.savannah.gnu.org/git/libiconv.git"
 SCRIPT_MIRROR="git://git.git.savannah.gnu.org/libiconv.git"
-SCRIPT_COMMIT="b5a1735e02bf43ee6e490fcf9395e8abc8d32432"
+SCRIPT_COMMIT="71d2eed23e94264abb1fff81a2caedff0a6ce170"
 
 SCRIPT_REPO2="https://git.savannah.gnu.org/git/gnulib.git"
 SCRIPT_MIRROR2="https://github.com/coreutils/gnulib.git"
-SCRIPT_COMMIT2="5df606bbd0ef54a8f150c3303c870b9381a661f0"
+SCRIPT_COMMIT2="8682727b796eb810e023bcdbe9a92f3ae6089952"
 
 ffbuild_enabled() {
     return 0

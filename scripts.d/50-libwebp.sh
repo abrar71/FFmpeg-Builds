@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://chromium.googlesource.com/webm/libwebp"
-SCRIPT_COMMIT="1844042d1ca751e62e61df7617dba19c98588339"
+SCRIPT_COMMIT="7dbad401961690e1803006f638add386ac38e6c4"
 
 ffbuild_enabled() {
     return 0

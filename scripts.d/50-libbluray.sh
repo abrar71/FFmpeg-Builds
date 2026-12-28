@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://code.videolan.org/videolan/libbluray.git"
-SCRIPT_COMMIT="f33a738fd7bb8b5e1148b0a5424778db7342450b"
+SCRIPT_COMMIT="c0aaaab2150192aa329dd11c5531db545e5d902b"
 
 ffbuild_depends() {
     echo base

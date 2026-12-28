@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/ngtcp2/nghttp3.git"
-SCRIPT_COMMIT="ac11a456eb9d76e55fd6c1626727111cd29d5459"
+SCRIPT_COMMIT="9f2c6106d253655de74b3ac5283e5be36100c90a"
 
 ffbuild_enabled() {
     return 0

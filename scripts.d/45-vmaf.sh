@@ -1,7 +1,12 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/Netflix/vmaf.git"
-SCRIPT_COMMIT="f712fa7564fe49b12991d83920b83573af2ae063"
+SCRIPT_COMMIT="159f2da61118d3b9f20f0ae39cf6bfa7a6057a82"
+
+ffbuild_depends() {
+    echo base
+    echo zimg
+}
 
 ffbuild_enabled() {
     return 0
@@ -10,10 +15,6 @@ ffbuild_enabled() {
 ffbuild_dockerbuild() {
     # Kill build of unused and broken tools
     echo > libvmaf/tools/meson.build
-
-    sed -i -E 's/([^.>:_[:alnum:]])swap\(/\1libsvm_swap(/g' libvmaf/src/svm.cpp
-    sed -i -E 's/([^.>:_[:alnum:]])min\(/\1libsvm_min(/g' libvmaf/src/svm.cpp
-    sed -i -E 's/([^.>:_[:alnum:]])max\(/\1libsvm_max(/g' libvmaf/src/svm.cpp
 
     mkdir build && cd build
 
@@ -25,6 +26,7 @@ ffbuild_dockerbuild() {
         -Denable_tests=false
         -Denable_docs=false
         -Denable_float=true
+        -Denable_zimg=true
     )
 
     if [[ $TARGET == *32 ]]; then

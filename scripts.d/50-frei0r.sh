@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/dyne/frei0r.git"
-SCRIPT_COMMIT="618dde79716fab4e428a05e6476325b9e6f5b063"
+SCRIPT_COMMIT="ae2957025c235481fe251ed7e4c1414d180bbfa0"
 
 ffbuild_enabled() {
     [[ $VARIANT == lgpl* ]] && return -1

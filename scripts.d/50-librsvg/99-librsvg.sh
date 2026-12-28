@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/GNOME/librsvg.git"
-SCRIPT_COMMIT="0c074d0a25adefd65843067306f9bc1fb609f68f"
+SCRIPT_COMMIT="96cfcc3fd91df21ba982117dc8459f293837c908"
 
 ffbuild_depends() {
     echo base

@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://code.videolan.org/videolan/libplacebo.git"
-SCRIPT_COMMIT="275f7dea27924cdd34ab2e6c20e448b6bc4fab65"
+SCRIPT_COMMIT="aaafef9d3f42daadb89511a04a83f6355443abae"
 
 ffbuild_depends() {
     echo base

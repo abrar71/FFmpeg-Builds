@@ -14,7 +14,7 @@ Builds run daily at 10:00 UTC (or GitHubs idea of that time) and are automatical
 
 **Auto-Builds run for win64, winarm64, linux64, linuxarm64, and linuxriscv64. There are no win32/x86 auto-builds, though you can produce win32 builds yourself following the instructions below.**
 
-Releases include FFmpeg master, 9.0, 8.1, and 4.4 in all six GPL, LGPL, and nonfree variants listed below.
+Releases include FFmpeg master, 9.1, 8.1, and 4.4 in all six GPL, LGPL, and nonfree variants listed below.
 
 Upstream changes are proposed through review PRs; see [upstream synchronization](docs/upstream-sync.md) for setup and review instructions.
 
@@ -69,6 +69,6 @@ Available variants:
 * `nonfree-shared` Same again, but with the nonfree set of dependencies.
 
 All of those can be optionally combined with any combination of addins:
-* `4.4`/`5.0`/`5.1`/`6.0`/`6.1`/`7.0`/`7.1`/`8.0`/`8.1`/`9.0` to build from the respective release branch instead of master.
+* `4.4`/`5.0`/`5.1`/`6.0`/`6.1`/`7.0`/`7.1`/`8.0`/`8.1`/`9.0`/`9.1` to build from the respective release branch instead of master.
 * `debug` to not strip debug symbols from the binaries. This increases the output size by about 250MB.
 * `lto` build all dependencies and ffmpeg with -flto=auto (HIGHLY EXPERIMENTAL, broken for Windows, sometimes works for Linux)

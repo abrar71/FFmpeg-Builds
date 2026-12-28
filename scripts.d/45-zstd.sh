@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/facebook/zstd.git"
-SCRIPT_COMMIT="49cf51799ea051457f57243527aa2058f999f005"
+SCRIPT_COMMIT="9943ea1f2693dc150750b9b90ab728544431091d"
 
 ffbuild_enabled() {
     return 0

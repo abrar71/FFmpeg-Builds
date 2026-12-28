@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/xqq/libaribcaption.git"
-SCRIPT_COMMIT="37dde0f32652c32aa98bf92278944d1cfb2e7354"
+SCRIPT_COMMIT="f1fb3be467dab1418a114439e2e74924d93bfbb0"
 
 ffbuild_depends() {
     echo base

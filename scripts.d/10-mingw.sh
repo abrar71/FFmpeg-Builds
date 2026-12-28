@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://git.code.sf.net/p/mingw-w64/mingw-w64.git"
-SCRIPT_COMMIT="7213d719fe344553aa24fef7cc7dedee4940d594"
+SCRIPT_COMMIT="fa932e4a585d459b0bb63ffae29fd74b8a67a24a"
 
 ffbuild_depends() {
     return 0

@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/GNOME/glib.git"
-SCRIPT_COMMIT="50b938a3e8f5154a25b5af3dd8b9dd8b2ccba7c3"
+SCRIPT_COMMIT="e712095f35f4f4d6398eece956869268b8c7c17c"
 
 ffbuild_depends() {
     echo base

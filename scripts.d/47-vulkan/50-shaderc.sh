@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/google/shaderc.git"
-SCRIPT_COMMIT="2737994b552137a85545f956e303d620e6ff232c"
+SCRIPT_COMMIT="3a6c74a0bd91523d55f9b7a134a5e87a353743c1"
 
 ffbuild_enabled() {
     (( $(ffbuild_ffver) > 404 )) || return -1

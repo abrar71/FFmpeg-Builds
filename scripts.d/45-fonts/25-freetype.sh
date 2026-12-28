@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://gitlab.freedesktop.org/freetype/freetype.git"
-SCRIPT_COMMIT="4ba7c3d82ab8b3cc80b869337d2c2b1913c5e415"
+SCRIPT_COMMIT="84255ea20269cfc0f92fd15cdfcd8afa1e7e9c8c"
 
 ffbuild_enabled() {
     return 0

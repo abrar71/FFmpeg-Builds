@@ -24,11 +24,13 @@ RUN \
         -and -not -name 'libmvec.*' \
         -and -not -name 'librt.*' \
         -and -not -name 'libpthread.*' \
+        -and -not -name 'libresolv.*' \
         \) -delete && \
     find /opt/ct-ng \( \
         -name 'libc.a' \
         -or -name 'libm.a' \
         -or -name 'libmvec.a' \
+        -or -name 'libresolv.a' \
         \) -delete && \
     mkdir /opt/ffbuild
 

@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/ultravideo/kvazaar.git"
-SCRIPT_COMMIT="1f11f9ae33ef0cbe48a7d335b7144af1ecfe8092"
+SCRIPT_COMMIT="e5f407fb94639e54ad9be62013d692dd0445fbbf"
 
 ffbuild_enabled() {
     return 0

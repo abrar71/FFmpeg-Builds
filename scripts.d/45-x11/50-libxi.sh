@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://gitlab.freedesktop.org/xorg/lib/libxi.git"
-SCRIPT_COMMIT="9ea632ab9dce9ad6630ef7db9d1850ea3d0a2419"
+SCRIPT_COMMIT="579d6ad3315382889d1801b55acbfa77869ab2c4"
 
 ffbuild_enabled() {
     [[ $TARGET != linux* ]] && return -1

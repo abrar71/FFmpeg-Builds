@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/libffi/libffi.git"
-SCRIPT_COMMIT="bc553867367246d140cd156f060bd0409f57f157"
+SCRIPT_COMMIT="720d8f0c4f3f9b22135ab766c47fb5769cfcd41f"
 
 ffbuild_enabled() {
     return 0

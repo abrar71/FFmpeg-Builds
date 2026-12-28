@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://code.videolan.org/rist/librist.git"
-SCRIPT_COMMIT="47ad5513d1aa0adb692d78f635512e7fa123f06e"
+SCRIPT_COMMIT="3f2755d1e0946a256553f024b3d438587ee78ede"
 
 ffbuild_enabled() {
     (( $(ffbuild_ffver) >= 404 )) || return -1

@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/fraunhoferhhi/vvenc.git"
-SCRIPT_COMMIT="0e7508b811bbea3cd510956ddb3193f3a4c93684"
+SCRIPT_COMMIT="529cef5f31baf6cf3cdd602c701e6314548164e7"
 
 ffbuild_enabled() {
     [[ $TARGET != *32 ]] || return -1

@@ -185,7 +185,7 @@ jobs:
       fail-fast: false
       matrix:
         runner: [ubuntu-latest]
-        target: [win32,win64,linux32,linux64,linuxarm64,linuxppc64,linuxmips64,linuxriscv64,linuxloongarch64]
+        target: [win32,win64,linux32,linux64,linuxarm64,linuxppc64,linuxmips64,linuxriscv64,linuxloongarch64,linuxarm32]
         include:
           - runner: ${{ vars.LARGE_RUNNER || 'ubuntu-latest' }}
             target: winarm64
@@ -203,6 +203,9 @@ jobs:
             arch: arm
           - runner: ubuntu-26.04-arm
             target: linuxloongarch64
+            arch: arm
+          - runner: ubuntu-26.04-arm
+            target: linuxarm32
             arch: arm
     steps:
       - name: Checkout
@@ -300,8 +303,11 @@ jobs:
       matrix:
         runner: [ubuntu-latest]
         target: [win64,winarm64,linux64,linuxarm64,linuxriscv64]
-        variant: [gpl,lgpl,gpl 8.1,gpl 9.0,lgpl 8.1,lgpl 9.0,gpl-shared,lgpl-shared,gpl-shared 8.1,gpl-shared 9.0,lgpl-shared 8.1,lgpl-shared 9.0,nonfree,nonfree 8.1,nonfree 9.0,nonfree-shared,nonfree-shared 8.1,nonfree-shared 9.0,gpl 4.4,lgpl 4.4,gpl-shared 4.4,lgpl-shared 4.4,nonfree 4.4,nonfree-shared 4.4]
+        variant: [gpl,lgpl,gpl 8.1,gpl 9.1,lgpl 8.1,lgpl 9.1,gpl-shared,lgpl-shared,gpl-shared 8.1,gpl-shared 9.1,lgpl-shared 8.1,lgpl-shared 9.1,nonfree,nonfree 8.1,nonfree 9.1,nonfree-shared,nonfree-shared 8.1,nonfree-shared 9.1,gpl 4.4,lgpl 4.4,gpl-shared 4.4,lgpl-shared 4.4,nonfree 4.4,nonfree-shared 4.4]
         include:
+          - runner: ubuntu-latest
+            target: win64
+            variant: gpl 9.0
           - runner: ubuntu-latest
             target: win64
             variant: gpl 8.0
@@ -330,6 +336,9 @@ jobs:
             target: linuxarm64
             variant: gpl
             arch: arm
+          - runner: ubuntu-latest
+            target: win64
+            variant: nonfree 9.0
           - runner: ubuntu-latest
             target: win64
             variant: nonfree 8.0
@@ -460,7 +469,7 @@ jobs:
       fail-fast: false
       matrix:
         target: [win64,winarm64,linux64,linuxarm64,linuxriscv64]
-        variant: [gpl,lgpl,gpl 8.1,gpl 9.0,lgpl 8.1,lgpl 9.0,gpl-shared,lgpl-shared,gpl-shared 8.1,gpl-shared 9.0,lgpl-shared 8.1,lgpl-shared 9.0,nonfree,nonfree 8.1,nonfree 9.0,nonfree-shared,nonfree-shared 8.1,nonfree-shared 9.0,gpl 4.4,lgpl 4.4,gpl-shared 4.4,lgpl-shared 4.4,nonfree 4.4,nonfree-shared 4.4]
+        variant: [gpl,lgpl,gpl 8.1,gpl 9.1,lgpl 8.1,lgpl 9.1,gpl-shared,lgpl-shared,gpl-shared 8.1,gpl-shared 9.1,lgpl-shared 8.1,lgpl-shared 9.1,nonfree,nonfree 8.1,nonfree 9.1,nonfree-shared,nonfree-shared 8.1,nonfree-shared 9.1,gpl 4.4,lgpl 4.4,gpl-shared 4.4,lgpl-shared 4.4,nonfree 4.4,nonfree-shared 4.4]
     steps:
       - name: Checkout
         uses: actions/checkout@v7

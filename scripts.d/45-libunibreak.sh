@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/adah1972/libunibreak.git"
-SCRIPT_COMMIT="f8172fe771ef620112247cadfb876aecaa4f769e"
+SCRIPT_COMMIT="9266fa15190eb2017476e6315b5176143a8f80b3"
 
 ffbuild_enabled() {
     return 0

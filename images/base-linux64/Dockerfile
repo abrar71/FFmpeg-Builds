@@ -23,6 +23,7 @@ RUN \
         -and -not -name 'libmvec.*' \
         -and -not -name 'librt.*' \
         -and -not -name 'libpthread.*' \
+        -and -not -name 'libresolv.*' \
         \) -delete && \
     find /opt/ct-ng \( \
         -name 'libdl.a' \
@@ -31,6 +32,7 @@ RUN \
         -or -name 'libmvec.a' \
         -or -name 'librt.a' \
         -or -name 'libpthread.a' \
+        -or -name 'libresolv.a' \
         \) -delete && \
     mkdir /opt/ffbuild
 
@@ -39,6 +41,7 @@ ENV FFBUILD_TOOLCHAIN=x86_64-ffbuild-linux-gnu \
 
 RUN \
     rustup default nightly && \
+    rustup target add "$FFBUILD_RUST_TARGET" && \
     echo "[unstable]\ntarget-applies-to-host = true\nhost-config = true\n" > "$CARGO_HOME"/config.toml && \
     echo "[target.$FFBUILD_RUST_TARGET]\nlinker = \"${FFBUILD_TOOLCHAIN}-gcc\"\nar = \"${FFBUILD_TOOLCHAIN}-gcc-ar\"\n" >> "$CARGO_HOME"/config.toml && \
     echo "[target.host]\nlinker = \"gcc\"\nar = \"ar\"\n" >> "$CARGO_HOME"/config.toml
