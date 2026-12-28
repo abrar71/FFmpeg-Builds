@@ -1,7 +1,9 @@
 #!/bin/bash
-set -e
+set -eo pipefail
 git fetch --tags
-TAGS=( $(git tag -l "autobuild-*" | sort -r) )
+# Go by releases, not tags: a tag without a release would make the deletion below fail.
+RELEASES="$(gh release list --exclude-drafts --limit 1000 --json tagName --jq '.[].tagName | select(startswith("autobuild-"))' | sort -r)"
+TAGS=( $RELEASES )
 
 KEEP_LATEST=14
 KEEP_MONTHLY=24
